@@ -1,0 +1,50 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 225 21% 7%;
+    --foreground: 210 20% 98%;
+    --card: 225 21% 10%;
+    --card-foreground: 210 20% 98%;
+    --popover: 225 21% 7%;
+    --popover-foreground: 210 20% 98%;
+    --primary: 228 100% 69%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 225 21% 15%;
+    --secondary-foreground: 210 20% 98%;
+    --muted: 225 21% 15%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 199 100% 62%;
+    --accent-foreground: 225 21% 7%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 20% 98%;
+    --border: 225 21% 18%;
+    --input: 225 21% 18%;
+    --ring: 228 100% 69%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline tracking-tight;
+  }
+}
+
+.bg-gradient-tech {
+  background: radial-gradient(circle at top left, hsla(228, 100%, 69%, 0.15), transparent 40%),
+              radial-gradient(circle at bottom right, hsla(199, 100%, 62%, 0.1), transparent 40%);
+}
+
+.glass-card {
+  @apply bg-card/50 backdrop-blur-md border border-white/5;
+}

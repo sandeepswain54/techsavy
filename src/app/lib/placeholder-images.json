@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-tech",
+      "description": "Abstract technical background",
+      "imageUrl": "https://picsum.photos/seed/techsavvy-hero/1200/800",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "project-1",
+      "description": "AI Dashboard Project",
+      "imageUrl": "https://picsum.photos/seed/project-dash/600/400",
+      "imageHint": "dashboard software"
+    },
+    {
+      "id": "project-2",
+      "description": "Cloud Infrastructure",
+      "imageUrl": "https://picsum.photos/seed/project-cloud/600/400",
+      "imageHint": "cloud server"
+    },
+    {
+      "id": "project-3",
+      "description": "Mobile App UI",
+      "imageUrl": "https://picsum.photos/seed/project-mobile/600/400",
+      "imageHint": "mobile interface"
+    },
+    {
+      "id": "avatar",
+      "description": "Professional avatar",
+      "imageUrl": "https://picsum.photos/seed/pro-avatar/400/400",
+      "imageHint": "professional person"
+    }
+  ]
+}
